@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "167746927396",
+    "firebase_url": "https://valentine-22847.firebaseio.com",
+    "project_id": "valentine-22847",
+    "storage_bucket": "valentine-22847.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167746927396:android:ae095beb3934d511cc51b1",
+        "android_client_info": {
+          "package_name": "com.chitkara.valentine"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "167746927396-0rc13jo5fc5v577hb3ph27i6hh1b21t0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5TMsA2IFqVsvkUL9zyDxBtbTbAh0xgek"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "167746927396-0rc13jo5fc5v577hb3ph27i6hh1b21t0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "167746927396-l3bps1ue7lamvaotsotugegkb526kt8j.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.chitkara.valentine"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
